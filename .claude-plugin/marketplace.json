@@ -9,11 +9,11 @@
     {
       "name": "bindwright",
       "description": "Sets up a repo for agentic coding from a few questions in the session: rules, session skills, guard hooks and review workflows, fitted to the repo.",
-      "version": "8.17.0",
+      "version": "8.17.1",
       "source": {
         "source": "archive",
-        "url": "https://github.com/starfoxcom/bindwright/releases/download/v8.17.0/bindwright-8.17.0.zip",
-        "sha256": "863c552c1ac4963fbc6a1b9fd8ae7d2039a437382001a6a55a7435abc9d946ce"
+        "url": "https://github.com/starfoxcom/bindwright/releases/download/v8.17.1/bindwright-8.17.1.zip",
+        "sha256": "5f48302f391966b7a44d9659c36bd6f5b365e282292b596db963b49d5ace8cd8"
       }
     },
     {

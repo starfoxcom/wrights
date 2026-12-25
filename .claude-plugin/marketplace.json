@@ -19,11 +19,11 @@
     {
       "name": "findwright",
       "description": "A code index that adapts to each project: plain-English questions, names and regex searches over every file the project tracks, served to Claude over MCP.",
-      "version": "2.12.3",
+      "version": "2.13.0",
       "source": {
         "source": "archive",
-        "url": "https://github.com/starfoxcom/findwright/releases/download/v2.12.3/findwright-2.12.3.zip",
-        "sha256": "a30c93c020874451761752118568adc6b07861a818c42cd10fe098bcf4496241"
+        "url": "https://github.com/starfoxcom/findwright/releases/download/v2.13.0/findwright-2.13.0.zip",
+        "sha256": "d9789a40ed6673db5ec115361ef02e253bde93e49d56acc8669ef9b408317a26"
       }
     }
   ]
